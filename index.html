@@ -1,0 +1,572 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8"/>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>MINIMA — Objetos Impresos en 3D</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com"/>
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin/>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,700;1,400&family=Outfit:wght@300;400;500&display=swap" rel="stylesheet"/>
+  <link rel="stylesheet" href="styles.css"/>
+</head>
+<body>
+
+<!-- NAV -->
+<nav id="mainNav">
+  <a href="#" class="nav-brand">
+    <span class="nav-brand-name">MINIMA</span>
+    <span class="nav-brand-sub">Objetos impresos en 3D</span>
+  </a>
+  <ul class="nav-links">
+    <li><a href="#colecciones">Colecciones</a></li>
+    <li><a href="#macetas">Macetas</a></li>
+    <li><a href="#tecnologia">Tecnología</a></li>
+  </ul>
+  <a href="https://wa.me/5491166035111?text=Hola!%20Vi%20MINIMA%20y%20quiero%20consultar%20%F0%9F%8C%B1" class="nav-cta" target="_blank" rel="noopener">Pedir ahora</a>
+  <button class="hamburger" id="hamburger" aria-label="Menú">
+    <span></span><span></span><span></span>
+  </button>
+</nav>
+
+<div class="mobile-menu" id="mobileMenu">
+  <a href="#colecciones" class="m-link">Colecciones</a>
+  <a href="#macetas" class="m-link">Macetas</a>
+  <a href="#tecnologia" class="m-link">Tecnología</a>
+  <a href="https://wa.me/5491166035111" target="_blank" rel="noopener">WhatsApp 🌱</a>
+</div>
+
+<!-- HERO -->
+<section class="hero">
+  <div class="hero-top">
+    <div class="hero-left">
+      <p class="hero-eyebrow">Diseño original · Impresión 3D</p>
+      <h1 class="hero-title">
+        Objetos únicos,<br><em>impresos</em> para<br>tu <span class="accent">espacio.</span>
+      </h1>
+      <p class="hero-desc">
+        En MINIMA diseñamos y fabricamos productos originales con tecnología de impresión 3D. Piezas pensadas al detalle, en mínimo tiempo.
+      </p>
+      <div class="hero-actions">
+        <a href="#colecciones" class="btn-primary">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="3" width="7" height="7"/><rect x="14" y="3" width="7" height="7"/><rect x="3" y="14" width="7" height="7"/><rect x="14" y="14" width="7" height="7"/></svg>
+          Ver colecciones
+        </a>
+        <a href="https://wa.me/5491166035111?text=Hola!%20Vi%20MINIMA%20y%20quiero%20consultar%20%F0%9F%8C%B1" target="_blank" rel="noopener" class="btn-link">
+          Consultar por WA
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
+        </a>
+      </div>
+    </div>
+
+    <!-- Hero collage -->
+    <div class="hero-visual">
+      <div class="hero-collage">
+        <img class="hc-main" src="images/florDeLoto.png" alt="Flor de Loto"/>
+        <img class="hc-top" src="images/Cleo.png" alt="Cleo"/>
+        <img class="hc-bottom" src="images/cat.png" alt="Cat"/>
+      </div>
+    </div>
+  </div>
+
+  <div class="hero-stats">
+    <div class="stat-block">
+      <span class="stat-n">3D</span>
+      <span class="stat-l">Impresión propia</span>
+    </div>
+    <div class="stat-block">
+      <span class="stat-n">100%</span>
+      <span class="stat-l">Diseño original</span>
+    </div>
+    <div class="stat-block">
+      <span class="stat-n">+50</span>
+      <span class="stat-l">Modelos únicos</span>
+    </div>
+    <div class="stat-block">
+      <span class="stat-n">🌿</span>
+      <span class="stat-l">Filamento PLA eco</span>
+    </div>
+  </div>
+</section>
+
+<!-- MARQUEE -->
+<div class="marquee-wrap">
+  <div class="marquee-track">
+    <span class="mq-item">Impresión 3D propia<span class="mq-dot"></span></span>
+    <span class="mq-item">Diseño original<span class="mq-dot"></span></span>
+    <span class="mq-item">Macetas para suculentas<span class="mq-dot"></span></span>
+    <span class="mq-item">Objetos de decoración<span class="mq-dot"></span></span>
+    <span class="mq-item">Piezas únicas<span class="mq-dot"></span></span>
+    <span class="mq-item">Filamento PLA ecológico<span class="mq-dot"></span></span>
+    <span class="mq-item">Envíos a todo el país<span class="mq-dot"></span></span>
+    <span class="mq-item">Impresión 3D propia<span class="mq-dot"></span></span>
+    <span class="mq-item">Diseño original<span class="mq-dot"></span></span>
+    <span class="mq-item">Macetas para suculentas<span class="mq-dot"></span></span>
+    <span class="mq-item">Objetos de decoración<span class="mq-dot"></span></span>
+    <span class="mq-item">Piezas únicas<span class="mq-dot"></span></span>
+    <span class="mq-item">Filamento PLA ecológico<span class="mq-dot"></span></span>
+    <span class="mq-item">Envíos a todo el país<span class="mq-dot"></span></span>
+  </div>
+</div>
+
+<!-- COLLECTIONS HUB -->
+<section class="collections-section" id="colecciones">
+  <div class="collections-header reveal">
+    <div>
+      <p class="s-label">Colecciones</p>
+      <h2 class="s-title">Todo lo que<br><em>fabricamos</em></h2>
+    </div>
+    <p style="font-size:.88rem;color:var(--muted);max-width:30ch;line-height:1.7">
+      Cada colección es un mundo. Explorá y encontrá lo que buscás.
+    </p>
+  </div>
+
+  <div class="collections-grid">
+
+    <!-- MACETAS — featured -->
+    <a href="#macetas" class="col-card col-macetas featured reveal" style="text-decoration:none">
+      <div class="col-card-inner">
+        <div class="col-bg"></div>
+        <div class="col-svg-art">
+          <svg viewBox="0 0 300 380" fill="none" xmlns="http://www.w3.org/2000/svg" style="max-width:220px;opacity:.75">
+            <ellipse cx="150" cy="368" rx="80" ry="10" fill="#b8623c" opacity=".2"/>
+            <path d="M100 240 L80 350 Q80 360 90 360 L210 360 Q220 360 220 350 L200 240 Z" fill="#c97a52" opacity=".85"/>
+            <path d="M100 240 L80 350 Q80 360 90 360 L150 360 L150 240 Z" fill="#d4845f" opacity=".3"/>
+            <rect x="90" y="232" width="120" height="16" rx="6" fill="#b8623c" opacity=".8"/>
+            <rect x="90" y="232" width="120" height="8" rx="6" fill="#d4845f" opacity=".7"/>
+            <text x="150" y="310" text-anchor="middle" font-family="Outfit,sans-serif" font-size="9" fill="#fff" fill-opacity=".4" letter-spacing="4">MINIMA</text>
+            <ellipse cx="150" cy="236" rx="58" ry="12" fill="#6b4a36" opacity=".7"/>
+            <ellipse cx="150" cy="234" rx="56" ry="10" fill="#7d5942" opacity=".7"/>
+            <ellipse cx="150" cy="204" rx="16" ry="38" fill="#8fc082" transform="rotate(-28 150 204)" opacity=".9"/>
+            <ellipse cx="150" cy="204" rx="16" ry="38" fill="#6b9664" transform="rotate(22 150 204)" opacity=".9"/>
+            <ellipse cx="150" cy="204" rx="16" ry="38" fill="#99cc8c" transform="rotate(50 150 204)" opacity=".9"/>
+            <ellipse cx="150" cy="204" rx="16" ry="38" fill="#7daa72" transform="rotate(-52 150 204)" opacity=".9"/>
+            <ellipse cx="150" cy="212" rx="10" ry="26" fill="#a0d494" transform="rotate(-12 150 212)"/>
+            <ellipse cx="150" cy="212" rx="10" ry="26" fill="#94cc88" transform="rotate(12 150 212)"/>
+            <circle cx="150" cy="218" r="13" fill="#b4e4a8"/>
+            <circle cx="150" cy="218" r="8" fill="#c8f0b8"/>
+            <circle cx="150" cy="218" r="4" fill="#dcfacc"/>
+          </svg>
+        </div>
+        <div class="col-gradient"></div>
+        <div class="col-info">
+          <p class="col-tag">Colección activa</p>
+          <h3 class="col-name">Macetas para<br>Suculentas</h3>
+          <p class="col-desc">Diseños únicos impresos en 3D. Perfectas para cactus, suculentas y plantas pequeñas.</p>
+          <span class="col-badge new">🌱 Disponible ahora</span>
+        </div>
+      </div>
+    </a>
+
+    <!-- DECORACIÓN -->
+    <div class="col-card col-deco reveal d1">
+      <div class="col-card-inner">
+        <div class="col-bg"></div>
+        <div class="col-svg-art">
+          <svg viewBox="0 0 200 200" fill="none" xmlns="http://www.w3.org/2000/svg" style="max-width:140px;opacity:.7">
+            <!-- geometric vase -->
+            <path d="M80 80 L70 160 Q70 168 78 168 L122 168 Q130 168 130 160 L120 80 Z" fill="#6b8a62" opacity=".6"/>
+            <rect x="72" y="74" width="56" height="12" rx="4" fill="#5f8054" opacity=".7"/>
+            <path d="M100 50 Q96 56 94 64 Q96 70 100 72 Q104 70 106 64 Q104 56 100 50 Z" fill="#7daa72" opacity=".8"/>
+            <path d="M100 52 Q86 58 80 70 L100 66 Z" fill="#8fc082" opacity=".7"/>
+            <path d="M100 52 Q114 58 120 70 L100 66 Z" fill="#8fc082" opacity=".7"/>
+          </svg>
+        </div>
+        <div class="col-gradient"></div>
+        <div class="col-info">
+          <p class="col-tag">En desarrollo</p>
+          <h3 class="col-name">Decoración</h3>
+          <p class="col-desc">Objetos para el hogar. Figuras, portalápices, porta-fotos y más.</p>
+          <span class="col-badge soon">✦ Próximamente</span>
+        </div>
+      </div>
+    </div>
+
+    <!-- ORGANIZACIÓN -->
+    <div class="col-card col-org soon-card reveal d2">
+      <div class="col-card-inner">
+        <div class="col-bg"></div>
+        <div class="col-svg-art">
+          <svg viewBox="0 0 200 200" fill="none" xmlns="http://www.w3.org/2000/svg" style="max-width:140px;opacity:.65">
+            <!-- tray / organizer -->
+            <rect x="50" y="90" width="100" height="70" rx="4" fill="#a09890" opacity=".5"/>
+            <rect x="50" y="90" width="100" height="8" rx="4" fill="#b8b0a8" opacity=".6"/>
+            <rect x="60" y="98" width="30" height="56" rx="2" fill="#c8c0b8" opacity=".4"/>
+            <rect x="98" y="98" width="44" height="26" rx="2" fill="#c8c0b8" opacity=".4"/>
+            <rect x="98" y="130" width="44" height="18" rx="2" fill="#c8c0b8" opacity=".35"/>
+            <!-- pencils hint -->
+            <rect x="68" y="72" width="4" height="30" rx="2" fill="#d4845f" opacity=".7"/>
+            <rect x="75" y="68" width="4" height="34" rx="2" fill="#6b8a62" opacity=".7"/>
+            <rect x="82" y="74" width="4" height="28" rx="2" fill="#a09890" opacity=".6"/>
+          </svg>
+        </div>
+        <div class="col-gradient"></div>
+        <div class="col-info">
+          <p class="col-tag">En desarrollo</p>
+          <h3 class="col-name">Organización</h3>
+          <p class="col-desc">Bandejas, organizadores y accesorios para tu escritorio y cocina.</p>
+          <span class="col-badge soon">✦ Próximamente</span>
+        </div>
+      </div>
+    </div>
+
+    <!-- TU IDEA -->
+    <div class="col-card soon-card reveal d3"
+      style="border:1.5px dashed var(--border);background:var(--white);border-radius:5px">
+      <div class="col-card-inner" style="min-height:220px;justify-content:center;align-items:center;text-align:center;gap:1rem">
+        <div style="width:48px;height:48px;border-radius:50%;background:var(--sand);display:flex;align-items:center;justify-content:center;font-size:1.3rem">✦</div>
+        <div>
+          <p style="font-family:'Playfair Display',serif;font-size:1.1rem;color:var(--ink);margin-bottom:.5rem">¿Tenés una idea?</p>
+          <p style="font-size:.78rem;color:var(--muted);line-height:1.6;max-width:20ch;margin:0 auto">Diseñamos y fabricamos piezas personalizadas a pedido.</p>
+        </div>
+        <a href="https://wa.me/5491166035111?text=Hola!%20Quiero%20consultar%20sobre%20una%20pieza%20personalizada" target="_blank" rel="noopener"
+          style="font-size:.7rem;letter-spacing:.15em;text-transform:uppercase;color:var(--terra);text-decoration:none;border:1px solid var(--terra);padding:.4rem 1rem;border-radius:100px;transition:background .3s,color .3s"
+          onmouseover="this.style.background='var(--terra)';this.style.color='#fff'"
+          onmouseout="this.style.background='transparent';this.style.color='var(--terra)'">
+          Consultar
+        </a>
+      </div>
+    </div>
+
+  </div>
+</section>
+
+<!-- MACETAS SECTION -->
+<section class="macetas-section" id="macetas">
+  <div class="macetas-header reveal">
+    <div>
+      <p class="s-label">Colección · Macetas 3D</p>
+      <h2 class="s-title">Macetas para<br><em>suculentas</em></h2>
+    </div>
+    <div class="filter-row">
+      <button class="f-btn active" data-filter="all">Todas</button>
+      <button class="f-btn" data-filter="organica">Orgánica</button>
+      <button class="f-btn" data-filter="gatos">Gatos</button>
+      <button class="f-btn" data-filter="buddie">Buddie</button>
+    </div>
+  </div>
+
+  <div class="products-grid" id="productsGrid">
+
+    <div class="prod-card reveal" data-cat="organica">
+      <div class="prod-visual">
+        <img src="images/florDeLoto.png" alt="Flor de Loto"/>
+      </div>
+      <div class="prod-info">
+      <div>
+        <p class="prod-cat">Orgánica</p>
+        <p class="prod-name">Flor de Loto</p>
+        <p class="prod-dims">112mm ancho · 115mm prof · 48mm alto</p>
+      </div>
+      <span class="prod-price">$7.000</span>
+    </div>
+    </div>
+
+    <div class="prod-card reveal d1" data-cat="organica">
+      <div class="prod-visual">
+        <img src="images/tulipan.png" alt="Tulipán"/>
+      </div>
+      <div class="prod-info">
+      <div>
+        <p class="prod-cat">Orgánica</p>
+        <p class="prod-name">Tulipán</p>
+      </div>
+      <span class="prod-price">$2.800</span>
+    </div>
+    </div>
+
+    <div class="prod-card reveal d2" data-cat="organica">
+      <div class="prod-visual">
+        <img src="images/cactus.png" alt="Cactus"/>
+      </div>
+      <div class="prod-info">
+      <div>
+        <p class="prod-cat">Orgánica</p>
+        <p class="prod-name">Cactus x3</p>
+        <p class="prod-dims">84mm ancho · 88mm prof · 55mm alto (c/u)</p>
+      </div>
+      <span class="prod-price">$12.000</span>
+    </div>
+    </div>
+
+    <div class="prod-card reveal" data-cat="gatos">
+      <div class="prod-visual">
+        <img src="images/cat.png" alt="Cat"/>
+      </div>
+      <div class="prod-info">
+      <div>
+        <p class="prod-cat">Gatos</p>
+        <p class="prod-name">Cat</p>
+      </div>
+      <span class="prod-price">$3.000</span>
+    </div>
+    </div>
+
+    <div class="prod-card reveal d1" data-cat="gatos">
+      <div class="prod-visual">
+        <img src="images/niceCat.png" alt="Nice Cat"/>
+      </div>
+      <div class="prod-info">
+      <div>
+        <p class="prod-cat">Gatos</p>
+        <p class="prod-name">Nice Cat</p>
+      </div>
+      <span class="prod-price">$3.000</span>
+    </div>
+    </div>
+
+    <div class="prod-card reveal d2" data-cat="gatos">
+      <div class="prod-visual">
+        <img src="images/setCats.png" alt="Set Cats"/>
+      </div>
+      <div class="prod-info">
+      <div>
+        <p class="prod-cat">Gatos</p>
+        <p class="prod-name">Set Cats</p>
+      </div>
+      <span class="prod-price">$15.000</span>
+    </div>
+    </div>
+
+    <div class="prod-card reveal" data-cat="buddie">
+      <div class="prod-visual">
+        <img src="images/Cleo.png" alt="Cleo"/>
+      </div>
+      <div class="prod-info">
+      <div>
+        <p class="prod-cat">Buddie</p>
+        <p class="prod-name">Cleo</p>
+        <p class="prod-dims">76mm ancho · 80mm prof · 60mm alto</p>
+      </div>
+      <span class="prod-price">$8.000</span>
+    </div>
+    </div>
+
+    <div class="prod-card reveal d1" data-cat="buddie">
+      <div class="prod-visual">
+        <img src="images/Shine.png" alt="Shine"/>
+      </div>
+      <div class="prod-info">
+      <div>
+        <p class="prod-cat">Buddie</p>
+        <p class="prod-name">Shine</p>
+        <p class="prod-dims">76mm ancho · 80mm prof · 60mm alto</p>
+      </div>
+      <span class="prod-price">$8.000</span>
+    </div>
+    </div>
+
+    <div class="prod-card reveal d2" data-cat="buddie">
+      <div class="prod-visual">
+        <img src="images/Tea.png" alt="Tea"/>
+      </div>
+      <div class="prod-info">
+      <div>
+        <p class="prod-cat">Buddie</p>
+        <p class="prod-name">Tea</p>
+        <p class="prod-dims">76mm ancho · 80mm prof · 60mm alto</p>
+      </div>
+      <span class="prod-price">$8.000</span>
+    </div>
+    </div>
+
+    <div class="prod-card reveal" data-cat="buddie">
+      <div class="prod-visual">
+        <img src="images/hearty.png" alt="Hearty"/>
+      </div>
+      <div class="prod-info">
+      <div>
+        <p class="prod-cat">Buddie</p>
+        <p class="prod-name">Hearty</p>
+        <p class="prod-dims">76mm ancho · 80mm prof · 60mm alto</p>
+      </div>
+      <span class="prod-price">$8.000</span>
+    </div>
+    </div>
+
+    <div class="prod-card reveal d1" data-cat="buddie">
+      <div class="prod-visual">
+        <img src="images/lovely.png" alt="Lovely"/>
+      </div>
+      <div class="prod-info">
+      <div>
+        <p class="prod-cat">Buddie</p>
+        <p class="prod-name">Lovely</p>
+        <p class="prod-dims">76mm ancho · 80mm prof · 60mm alto</p>
+      </div>
+      <span class="prod-price">$8.000</span>
+    </div>
+    </div>
+
+
+    <div class="prod-card reveal" data-cat="buddie">
+      <div class="prod-visual">
+        <img src="images/relax.png" alt="Relax"/>
+      </div>
+      <div class="prod-info">
+      <div>
+        <p class="prod-cat">Buddie</p>
+        <p class="prod-name">Relax</p>
+        <p class="prod-dims">76mm ancho · 80mm prof · 60mm alto</p>
+      </div>
+      <span class="prod-price">$8.000</span>
+    </div>
+    </div>
+
+  </div>
+</section>
+
+<!-- TECH SECTION -->
+<section class="tech-section" id="tecnologia">
+  <div class="tech-inner">
+    <div>
+      <p class="tech-label">Nuestra tecnología</p>
+      <h2 class="tech-title">Todo impreso<br>en <em>3D,</em><br>por nosotros.</h2>
+      <p class="tech-desc">No compramos a terceros — fabricamos cada pieza con nuestra propia impresora. Eso significa control total sobre la calidad, el diseño y los tiempos.</p>
+      <div class="tech-features">
+        <div class="tech-feat">
+          <div class="tech-feat-icon">🖨️</div>
+          <div class="tech-feat-body">
+            <h4>Impresión FDM de precisión</h4>
+            <p>Superficies lisas y detalles perfectos en cada pieza.</p>
+          </div>
+        </div>
+        <div class="tech-feat">
+          <div class="tech-feat-icon">🌿</div>
+          <div class="tech-feat-body">
+            <h4>Filamento PLA ecológico</h4>
+            <p>Material biodegradable derivado del maíz. Amigable con tus plantas y con el planeta.</p>
+          </div>
+        </div>
+        <div class="tech-feat">
+          <div class="tech-feat-icon">🎨</div>
+          <div class="tech-feat-body">
+            <h4>Colores según stock</h4>
+            <p>Tenemos una variedad de colores disponibles. Consultanos antes de pedir para ver qué hay en stock.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+    <div class="tech-visual reveal">
+      <svg viewBox="0 0 420 380" fill="none" xmlns="http://www.w3.org/2000/svg">
+        <!-- printer simplified dark version -->
+        <rect x="80" y="296" width="260" height="24" rx="5" fill="#3a3028"/>
+        <rect x="80" y="296" width="260" height="12" rx="5" fill="#4a4038"/>
+        <rect x="88" y="120" width="16" height="180" rx="4" fill="#302820"/>
+        <rect x="316" y="120" width="16" height="180" rx="4" fill="#302820"/>
+        <rect x="86" y="112" width="248" height="14" rx="4" fill="#282018"/>
+        <!-- Glass enclosure -->
+        <rect x="104" y="118" width="212" height="182" rx="2" fill="#e8f8f0" fill-opacity=".06" stroke="#90c8a8" stroke-opacity=".2" stroke-width=".8"/>
+        <!-- Gantry -->
+        <rect x="96" y="168" width="228" height="7" rx="2" fill="#383028"/>
+        <rect x="96" y="168" width="228" height="3.5" rx="2" fill="#484038"/>
+        <!-- Print head -->
+        <rect x="188" y="162" width="44" height="50" rx="3" fill="#b8623c"/>
+        <rect x="188" y="162" width="22" height="50" rx="3" fill="#c87848" opacity=".4"/>
+        <path d="M206 212 L210 228 L214 212 Z" fill="#944828"/>
+        <circle cx="210" cy="228" r="2.5" fill="#703818"/>
+        <!-- Filament -->
+        <path d="M210 228 L210 248" stroke="#d4845f" stroke-width="2" stroke-linecap="round" opacity=".9"/>
+        <!-- Object printing: geometric pot -->
+        <path d="M186 248 L178 286 Q178 290 182 290 L238 290 Q242 290 242 286 L234 248 Z" fill="#c97a52" fill-opacity=".7"/>
+        <rect x="176" y="243" width="68" height="8" rx="3" fill="#a86040" fill-opacity=".8"/>
+        <!-- Layer glow lines -->
+        <line x1="179" y1="258" x2="239" y2="258" stroke="#d4845f" stroke-opacity=".3" stroke-width=".6"/>
+        <line x1="179" y1="265" x2="239" y2="265" stroke="#d4845f" stroke-opacity=".25" stroke-width=".6"/>
+        <line x1="179" y1="272" x2="239" y2="272" stroke="#d4845f" stroke-opacity=".2" stroke-width=".6"/>
+        <line x1="179" y1="279" x2="239" y2="279" stroke="#d4845f" stroke-opacity=".15" stroke-width=".6"/>
+        <!-- Green LED -->
+        <circle cx="328" cy="130" r="4" fill="#4CAF50" opacity=".8"/>
+        <circle cx="328" cy="130" r="8" fill="#4CAF50" opacity=".12"/>
+        <!-- Filament spool -->
+        <circle cx="354" cy="200" r="18" fill="#4a4038" opacity=".6"/>
+        <circle cx="354" cy="200" r="12" fill="#382820" opacity=".6"/>
+        <circle cx="354" cy="200" r="5" fill="#2a2018" opacity=".7"/>
+        <!-- Display -->
+        <rect x="96" y="126" width="48" height="32" rx="2" fill="#1a2830" opacity=".9"/>
+        <rect x="99" y="129" width="42" height="26" rx="1" fill="#0e2838" opacity=".9"/>
+        <text x="120" y="140" text-anchor="middle" font-family="Outfit,sans-serif" font-size="5" fill="#4CAF50" opacity=".8">PRINT</text>
+        <text x="120" y="149" text-anchor="middle" font-family="Outfit,sans-serif" font-size="5" fill="#fff" opacity=".45">68%</text>
+        <!-- Progress bar in display -->
+        <rect x="101" y="152" width="38" height="2" rx="1" fill="#1a3040"/>
+        <rect x="101" y="152" width="26" height="2" rx="1" fill="#4CAF50" opacity=".7"/>
+        <!-- Shadow -->
+        <ellipse cx="210" cy="330" rx="100" ry="10" fill="#b8a898" opacity=".15"/>
+      </svg>
+    </div>
+  </div>
+</section>
+
+<!-- PROCESS -->
+<section class="process-section" id="proceso">
+  <div class="reveal">
+    <p class="s-label">Cómo funciona</p>
+    <h2 class="s-title">Del pedido a<br><em>tu puerta</em></h2>
+  </div>
+  <div class="process-steps">
+    <div class="p-step reveal">
+      <div class="p-num-wrap"><span class="p-num">01</span></div>
+      <h3 class="p-title">Elegís</h3>
+      <p class="p-desc">Explorás la colección y elegís el modelo. Podés pedirnos más fotos o colores disponibles.</p>
+    </div>
+    <div class="p-step reveal d1">
+      <div class="p-num-wrap"><span class="p-num">02</span></div>
+      <h3 class="p-title">Escribís</h3>
+      <p class="p-desc">Nos mandás un WhatsApp. En minutos confirmamos stock, color y precio final.</p>
+    </div>
+    <div class="p-step reveal d2">
+      <div class="p-num-wrap"><span class="p-num">03</span></div>
+      <h3 class="p-title">Imprimimos</h3>
+      <p class="p-desc">Todo se hace a pedido — nada queda en stock. Tu pieza se imprime en 72 hs. 🖨️</p>
+    </div>
+    <div class="p-step reveal d3">
+      <div class="p-num-wrap"><span class="p-num">04</span></div>
+      <h3 class="p-title">Llega</h3>
+      <p class="p-desc">Lo embalamos con cuidado y lo enviamos. Seguimiento en tiempo real del envío.</p>
+    </div>
+  </div>
+</section>
+
+<!-- CTA -->
+<div class="cta-wrap">
+  <div class="cta-inner reveal">
+    <div>
+      <p class="cta-label-text">¿Empezamos?</p>
+      <h2 class="cta-title">Mínimo tiempo.<br><em>Máximos proyectos.</em></h2>
+      <p class="cta-sub">Escribinos y encontramos el objeto perfecto para tu espacio. Respondemos rápido.</p>
+    </div>
+    <div class="cta-btn-group">
+      <a href="https://wa.me/5491166035111?text=Hola!%20Vi%20MINIMA%20y%20quiero%20consultar%20%F0%9F%8C%B1" target="_blank" rel="noopener" class="btn-wa">
+        <svg viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413Z"/></svg>
+        Escribir por WhatsApp
+      </a>
+      <a href="#colecciones" class="btn-wa-ghost">Ver colecciones</a>
+    </div>
+  </div>
+</div>
+
+<!-- FOOTER -->
+<footer>
+  <a href="#" class="footer-logo">
+    MINIMA
+    <small>Objetos impresos en 3D</small>
+  </a>
+  <p class="footer-copy">© 2026 Minima · Diseño y fabricación 3D</p>
+  <ul class="footer-nav">
+    <li><a href="#colecciones">Colecciones</a></li>
+    <li><a href="#macetas">Macetas</a></li>
+    <li><a href="#tecnologia">Tecnología</a></li>
+    <li><a href="https://wa.me/5491166035111" target="_blank" rel="noopener">WhatsApp</a></li>
+  </ul>
+</footer>
+
+<!-- WA FLOAT -->
+<div class="wa-float">
+  <span class="wa-tip">Consultá cualquier cosa 🌱</span>
+  <a class="wa-float-btn" href="https://wa.me/5491166035111?text=Hola!%20Vi%20MINIMA%20y%20quiero%20consultar%20%F0%9F%8C%B1" target="_blank" rel="noopener" aria-label="WhatsApp">
+    <svg viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413Z"/></svg>
+  </a>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
